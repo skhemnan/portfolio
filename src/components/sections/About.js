@@ -63,16 +63,6 @@ const projects = [
 		tags: ['LLMs', 'GitHub', 'Slack']
 	},
 	{
-		name: 'YTT',
-		text: 'My terminal app for watching YouTube without the web app: a feed, a queue, and playback in mpv.',
-		tags: ['Python', 'mpv']
-	},
-	{
-		name: 'Action Button shortcuts',
-		text: "One press on my iPhone starts a voice shortcut that runs on Apple's on-device AI.",
-		tags: ['Siri Shortcuts', 'Apple Intelligence']
-	},
-	{
 		name: 'Filtable',
 		link: links.filtable,
 		text: "A REST API to CSV converter I built for Bitvore's operations team to speed up acceptance testing of its AI sentiment algorithm.",
