@@ -5,7 +5,7 @@ import hello from '../../assets/hello.png'
 const links = {
 	popl: 'https://popl.co',
 	gajigesa: 'https://techcrunch.com/2021/02/03/gajigesa-a-fintech-startup-serving-underbanked-indonesian-workers-raises-2-5-million-seed-round/',
-	bitvore: 'http://www.bitvore.com',
+	bitvore: 'https://bondwave.com/bondwave-acquires-bitvore-fixed-income-data-analytics-business/',
 	filtable: 'https://github.com/skhemnan/filtable',
 	visitr: 'http://skhemnan.github.io/visitr',
 	calendly: 'https://calendly.com/saahil-khemnani/introductory-call',
@@ -129,7 +129,7 @@ const About = ({darkEnabled}) => {
 					<p className="about-body" style={{color: body}}>
 						Hello friend! I'm Saahil, a <K>solutions and support engineer</K> in Southern California.
 						For almost three years I was at <K link={links.popl}>Popl</K>, an AI lead capture and CRM sync platform.
-						I started on the <K>front end</K>, moved to the <K>mobile app</K>, and ended as a <K>Solutions Engineer</K> and
+						I started in <K>front end engineering</K>, moved to <K>mobile engineering</K>, and ended as a <K>Solutions Engineer</K> and
 						the <K>L3 escalation point</K> for enterprise integrations. That meant jumping on calls when <K>Salesforce</K>,{' '}
 						<K>HubSpot</K>, <K>Marketo</K> or <K>SSO</K> wasn't behaving, reading the logs and API payloads live,
 						and explaining the fix in plain English.
@@ -145,8 +145,8 @@ const About = ({darkEnabled}) => {
 						That mix is why I like this work: I can read the code, and I like talking to the people who use it.
 					</p>
 					<p className="about-body" style={{color: body}}>
-						Outside work, I build little machines on my iPhone and Mac: <K>Siri Shortcuts</K> on the Action Button,
-						a terminal app for watching YouTube, and a <K>Mac mini</K> setup at home. When I'm not tinkering, you'll find me
+						Outside work, I build little <K>automations</K> and <K>scripts</K> on my iPhone and Mac. I like pulling data out of
+						messy places, like <K>scraping</K> sites and APIs, and turning it into a faster, cleaner UI than the one it came from. When I'm not tinkering, you'll find me
 						watching Marvel movies or eating a Chipotle burrito. I'd love to chat, so <K link={links.calendly}>schedule a call</K>!
 					</p>
 				</section>
