@@ -103,7 +103,7 @@ const About = ({darkEnabled}) => {
 		: (darkEnabled ? '#d9d9d9' : '#55534b')
 	const muted = darkEnabled ? '#a9a7a0' : '#79776c'
 
-	// Key words stay dark when you hover the Memoji, so the highlights pop out
+	// Key words stay dark when the Memoji is clicked, so the highlights pop out
 	const K = ({children, link}) => link
 		? <a className="key-link" style={{color: strong}} href={link} target="_blank" rel="noreferrer">{children}</a>
 		: <span style={{color: strong}}>{children}</span>
@@ -113,10 +113,12 @@ const About = ({darkEnabled}) => {
 	return (
 		<>
 			<div className="about-icon">
-				{!fade && <p className="hover-over bounce-2" style={{color: strong}}>Hover over me!</p>}
+				<p className={fade ? "hover-over" : "hover-over bounce-2"} style={{color: strong}}>{fade ? 'Click to undo' : 'Click me!'}</p>
 				<a
-					onMouseEnter={() => {setFade(true)}}
-					onMouseLeave={() => {setFade(false)}}
+					onClick={() => {setFade(f => !f)}}
+					role="button"
+					aria-pressed={fade}
+					title={fade ? 'Show all text' : 'Highlight the key words'}
 					style={{cursor: 'pointer'}}
 				>
 					<img src={hello} alt="Saahil's Memoji" style={{width: 'auto', height: 150}}/>
