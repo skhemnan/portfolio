@@ -123,7 +123,7 @@ const About = ({darkEnabled}) => {
 
 				<section className="about-block">
 					<p className="about-body" style={{color: body}}>
-						Hello friend! I'm Saahil, a <K>solutions and support engineer</K> in Southern California.
+						Hello friend! I'm Saahil, a <K>software and solutions engineer</K> in Southern California.
 						For almost three years I was at <K link={links.popl}>Popl</K>, an AI lead capture and CRM sync platform.
 						I started in <K>front end engineering</K>, moved to <K>mobile engineering</K>, and ended as a <K>Solutions Engineer</K> and
 						the <K>L3 escalation point</K> for enterprise integrations. That meant jumping on calls when <K>Salesforce</K>,{' '}
