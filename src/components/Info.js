@@ -56,17 +56,17 @@ const Info = ({darkEnabled, setDarkEnabled}) => {
     {id: 2, name: 'github', title: 'browse my github.', link: 'http://www.github.com/skhemnan', icon: <FiGithub/>},
     {id: 3, name: 'linkedin', title: 'visit my linkedin.', link: 'http://www.linkedin.com/in/hellosaahil', icon: <FiLinkedin/>},
     {id: 4, name: 'email', title: 'send me an email.', link: 'mailto:saahil.khemlani@gmail.com', icon: <FiAtSign/>},
-    {id: 5, name: 'resume', title: 'download my resume.', link: 'https://drive.google.com/file/d/1dOmZOabsM7aNMPk8lTl40YMK8dRqMYKS/view?usp=sharing', icon: <FiArrowDownCircle/>}
+    {id: 5, name: 'resume', title: 'download my resume.', link: `${process.env.PUBLIC_URL}/Saahil_Khemnani_Resume.pdf`, icon: <FiArrowDownCircle/>}
   ]
 
   return (
     <AnimatePresence>
       {Object.keys(section).length != 0 && <div className='back'><h3 className="arrow" style={{color: colorSwitch}} onClick={() => {setSection({})}}><FiArrowLeft/></h3></div> }
-         <div className="info">
+         <div className={(Object.keys(section).length === 0) ? "info" : "info info-page"}>
             {(heading === 0 && Object.keys(section).length === 0) ? 
               <>
                 <h1 className={"main-title"} style={{color: colorSwitch}}>Saahil Khemnani</h1>
-                <h2 className={"subtitle"} style={{color: colorSwitch}}> Software Engineer. Product Analyst. Tech enthusiast.</h2>
+                <h2 className={"subtitle"} style={{color: colorSwitch}}> Solutions &amp; Support Engineer. Integrations nerd. Tech enthusiast.</h2>
               </>
               :
               <>
@@ -78,7 +78,7 @@ const Info = ({darkEnabled, setDarkEnabled}) => {
                 {(Object.keys(section).length != 0) && <About darkEnabled={darkEnabled}/>} 
               </>
             }
-            <div className={(Object.keys(section).length === 0) ? "social-container" : 'social-container-bottom'}>
+            <div className={(Object.keys(section).length === 0) ? "social-container" : 'social-container-page'}>
               {titles.map(x => {
                 return (
                    <div className="social-links" key={x.id}>
@@ -109,7 +109,7 @@ const Info = ({darkEnabled, setDarkEnabled}) => {
                 )
               })}
            </div>
-           {(Object.keys(section).length != 0) && <div className="switch-container-bottom"> <Switch {...switchProps}/> </div> }
+           {(Object.keys(section).length != 0) && <div className="switch-container-page"> <Switch {...switchProps}/> </div> }
           </div>
           {(Object.keys(section).length == 0) && <div className="switch-container"> <Switch {...switchProps}/> </div> }
 

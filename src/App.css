@@ -462,3 +462,120 @@ body {
 	}
 
 }
+
+/* 2026 about page: one scrolling column */
+
+.info-page {
+	justify-content: flex-start;
+	overflow-y: visible;
+	padding-top: max(7vw, 80px);
+}
+
+.about-page {
+	width: min(820px, 88vw);
+	display: flex;
+	flex-direction: column;
+	margin-top: 20px;
+}
+
+.about-block {
+	margin-bottom: 56px;
+}
+
+.about-heading {
+	font-family: garamond;
+	font-weight: 100;
+	font-size: 48px;
+	margin-bottom: 20px;
+}
+
+.about-body {
+	font-family: garamond;
+	font-size: 23px;
+	line-height: 1.35;
+	margin-bottom: 14px;
+	transition: color 0.5s ease;
+}
+
+.key-link {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.job {
+	margin-bottom: 26px;
+}
+
+.job-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.job-company, .project-name {
+	font-family: garamond;
+	font-weight: 600;
+	font-size: 26px;
+}
+
+.job-dates, .project-where, .project-tags {
+	font-family: garamond;
+	font-size: 19px;
+	font-weight: 400;
+}
+
+.job-role {
+	font-family: garamond;
+	font-size: 20px;
+	font-style: italic;
+	margin: 2px 0 6px;
+}
+
+.project-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 18px;
+}
+
+.project-card {
+	border: solid 1px #d9d9d9;
+	border-radius: 14px;
+	padding: 18px 20px 12px;
+}
+
+.project-card .about-body {
+	font-size: 20px;
+	margin: 8px 0 10px;
+}
+
+.toolbox-line {
+	margin-bottom: 8px;
+}
+
+.social-container-page, .switch-container-page {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 18px;
+}
+
+.switch-container-page {
+	padding-bottom: 40px;
+}
+
+@media only screen and (max-width: 600px) {
+	.project-grid {
+		grid-template-columns: 1fr;
+	}
+	.about-body {
+		font-size: 20px;
+	}
+	.about-heading {
+		font-size: 40px;
+	}
+	.info-page {
+		padding-top: 110px;
+	}
+}
