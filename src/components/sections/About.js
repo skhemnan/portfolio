@@ -1,6 +1,7 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React from 'react'
-import hello from '../../assets/hello.png'
+import memojiSmile from '../../assets/memoji-smile.png'
+import memojiFocus from '../../assets/memoji-focus.png'
 
 const links = {
 	popl: 'https://popl.co',
@@ -97,6 +98,9 @@ const About = ({darkEnabled}) => {
 
 	const [fade, setFade] = React.useState(false)
 
+	// Load the glasses version up front so the swap is instant on first click
+	React.useEffect(() => { const img = new Image(); img.src = memojiFocus }, [])
+
 	const strong = darkEnabled ? 'white' : 'black'
 	const body = fade
 		? (darkEnabled ? '#5f5d55' : '#d9d9d9')
@@ -121,7 +125,7 @@ const About = ({darkEnabled}) => {
 					title={fade ? 'Show all text' : 'Highlight the key words'}
 					style={{cursor: 'pointer'}}
 				>
-					<img src={hello} alt="Saahil's Memoji" style={{width: 'auto', height: 150}}/>
+					<img src={fade ? memojiFocus : memojiSmile} alt="Saahil's Memoji" style={{width: 'auto', height: 150}}/>
 				</a>
 			</div>
 
